@@ -5,10 +5,11 @@
 [![GitHub License](https://img.shields.io/github/license/Valiice/ReportHelper?style=flat-square&color=orange)](LICENSE.md)
 [![GitHub Issues](https://img.shields.io/github/issues/Valiice/ReportHelper?style=flat-square)](https://github.com/Valiice/ReportHelper/issues)
 [![Download Latest Zip](https://img.shields.io/badge/Download-Latest%20Zip-blue?style=flat-square)](https://github.com/Valiice/ReportHelper/releases/latest/download/ReportHelper.zip)
+[![Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/bvsj3ZDWpF)
 
 Write harassment reports without the hassle.
 
-The game's report form is awkward to type in, and by the time you open it the chat you want to quote has scrolled away. Report Helper keeps the last 24 hours of who you played with and what they said, and gives you a normal text box to write the report in. You then copy the result and paste it into the game's form.
+The game's report form is awkward to type in, and by the time you open it the chat you want to quote has scrolled away. Report Helper keeps about the last 24 hours of who you played with and what they said, and gives you a normal text box to write the report in. You then copy the result and paste it into the game's form.
 
 ## Installation
 
@@ -82,7 +83,7 @@ Report Helper shows both counters and disables the copy button when the text wil
 ## Privacy
 
 - Report Helper never writes into the game's form and never submits anything. You paste and send the report yourself.
-- History is kept in a file in the plugin's config folder so it survives a restart. Entries are deleted after 24 hours, and **Clear history** (hold Ctrl) deletes everything at once.
+- History is kept in a file in the plugin's config folder so it survives a restart. Entries are deleted after about 24 hours, and **Clear history** (hold Ctrl) deletes everything at once.
 - Nothing leaves your machine unless you copy it yourself.
 
 Report Helper shows what was said. Whether it breaks the rules is for you and the GMs to decide.
@@ -92,6 +93,12 @@ Report Helper shows what was said. Whether it breaks the rules is for you and th
 - Your own chat lines are not recorded, only those of other players.
 - A player who says nothing and is not in your party or alliance is not listed.
 - The window opens for every Support Desk form, including bug reports and suggestions.
+
+## Help and support
+
+Questions, bug reports and ideas are welcome on Discord: [join Vali's Plugins](https://discord.gg/bvsj3ZDWpF).
+
+The plugin is free and stays free. If you want to say thanks, you can [buy me a coffee on Ko-fi](https://ko-fi.com/valiice). A donation is only a thank-you and buys nothing extra.
 
 ## License & Copyright
 
